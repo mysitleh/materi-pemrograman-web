@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dasar CSS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        nav {
+            background: #1572b6;
+            color: white;
+            padding: 15px;
+            margin: -30px -30px 30px -30px;
+            border-radius: 15px 15px 0 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #1572b6;
+            padding-bottom: 10px;
+        }
+        .example-box {
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            margin: 20px 0;
+            overflow: hidden;
+        }
+        .code-section {
+            background: #f8f9fa;
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+            font-family: monospace;
+            font-size: 14px;
+        }
+        .result-section {
+            padding: 20px;
+            background: white;
+        }
+        .selector-demo {
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+        }
+        .class-demo { background: #e3f2fd; }
+        .id-demo { background: #f3e5f5; }
+        .element-demo { background: #e8f5e8; }
+        
+        /* Demo styles untuk contoh */
+        .highlight { background: yellow; }
+        .blue-text { color: blue; }
+        .large-text { font-size: 24px; }
+        .center { text-align: center; }
+        .border-demo {
+            border: 3px solid #ff6b6b;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        .shadow-demo {
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+        }
+        .gradient-demo {
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="../">← Kembali ke CSS</a>
+            <a href="02-flexbox.html">Flexbox →</a>
+        </nav>
+
+        <h1>Dasar CSS</h1>
+        
+        <p>CSS (Cascading Style Sheets) digunakan untuk mengatur tampilan HTML. CSS menggunakan <strong>selector</strong> untuk memilih elemen dan <strong>property</strong> untuk mengatur style.</p>
+
+        <h2>🎯 Syntax CSS</h2>
+        <div class="example-box">
+            <div class="code-section">
+selector {
+    property: value;
+    property: value;
+}
+
+/* Contoh */
+h1 {
+    color: blue;
+    font-size: 24px;
+    text-align: center;
+}
+            </div>
+            <div class="result-section">
+                <h1 style="color: blue; font-size: 24px; text-align: center;">Contoh Heading dengan Style CSS</h1>
+            </div>
+        </div>
+
+        <h2>🔍 Types of Selectors</h2>
+
+        <h3>1. Element Selector</h3>
+        <div class="example-box">
+            <div class="code-section">
+p {
+    background-color: #e8f5e8;
+    padding: 10px;
+    border-radius: 5px;
+}
+            </div>
+            <div class="result-section">
+                <p class="element-demo">Ini adalah paragraf dengan element selector. Semua tag &lt;p&gt; akan mendapat style ini.</p>
+            </div>
+        </div>
+
+        <h3>2. Class Selector</h3>
+        <div class="example-box">
+            <div class="code-section">
+.highlight {
+    background-color: yellow;
+}
+
+.blue-text {
+    color: blue;
+}
+            </div>
+            <div class="result-section">
+                <p class="highlight">Teks ini menggunakan class "highlight"</p>
+                <p class="blue-text">Teks ini menggunakan class "blue-text"</p>
+                <p class="highlight blue-text">Teks ini menggunakan kedua class</p>
+            </div>
+        </div>
+
+        <h3>3. ID Selector</h3>
+        <div class="example-box">
+            <div class="code-section">
+#special-paragraph {
+    background-color: #f3e5f5;
+    padding: 15px;
+    border-left: 5px solid purple;
+}
+            </div>
+            <div class="result-section">
+                <p id="special-paragraph" class="id-demo">Ini adalah paragraf dengan ID "special-paragraph". ID harus unik dalam satu halaman.</p>
+            </div>
+        </div>
+
+        <h2>📦 Box Model</h2>
+        <p>Setiap elemen HTML adalah sebuah kotak yang terdiri dari:</p>
+        <div class="example-box">
+            <div class="code-section">
+.box-model-demo {
+    width: 200px;
+    height: 100px;
+    padding: 20px;        /* Ruang dalam */
+    border: 5px solid red; /* Border */
+    margin: 15px;         /* Ruang luar */
+    background: lightblue;
+}
+            </div>
+            <div class="result-section">
+                <div style="width: 200px; height: 100px; padding: 20px; border: 5px solid red; margin: 15px; background: lightblue; display: inline-block;">
+                    Content Area<br>
+                    200x100px
+                </div>
+                <p><small>Total width = width + padding + border + margin = 200 + 40 + 10 + 30 = 280px</small></p>
+            </div>
+        </div>
+
+        <h2>🎨 Common CSS Properties</h2>
+
+        <h3>Text Properties</h3>
+        <div class="example-box">
+            <div class="code-section">
+.text-demo {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+    text-decoration: underline;
+    letter-spacing: 2px;
+    line-height: 1.5;
+}
+            </div>
+            <div class="result-section">
+                <p style="font-family: Georgia, serif; font-size: 18px; font-weight: bold; color: #333; text-align: center; text-decoration: underline; letter-spacing: 2px; line-height: 1.5;">
+                    Contoh text dengan berbagai property
+                </p>
+            </div>
+        </div>
+
+        <h3>Background Properties</h3>
+        <div class="example-box">
+            <div class="code-section">
+.gradient-demo {
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+            </div>
+            <div class="result-section">
+                <div class="gradient-demo">
+                    Background dengan Linear Gradient
+                </div>
+            </div>
+        </div>
+
+        <h3>Border & Shadow</h3>
+        <div class="example-box">
+            <div class="code-section">
+.border-demo {
+    border: 3px solid #ff6b6b;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.shadow-demo {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    padding: 15px;
+    border-radius: 8px;
+}
+            </div>
+            <div class="result-section">
+                <div class="border-demo">
+                    Kotak dengan border dan border-radius
+                </div>
+                <br>
+                <div class="shadow-demo">
+                    Kotak dengan box-shadow
+                </div>
+            </div>
+        </div>
+
+        <h2>🔧 CSS Specificity</h2>
+        <p>Urutan prioritas CSS (dari tinggi ke rendah):</p>
+        <ol>
+            <li><strong>Inline styles</strong> - <code>style="color: red"</code></li>
+            <li><strong>IDs</strong> - <code>#myId</code></li>
+            <li><strong>Classes</strong> - <code>.myClass</code></li>
+            <li><strong>Elements</strong> - <code>p, h1, div</code></li>
+        </ol>
+
+        <h2>📱 Ways to Add CSS</h2>
+        
+        <h3>1. Inline CSS</h3>
+        <div class="code-section">
+&lt;p style="color: blue; font-size: 18px;"&gt;Teks dengan inline CSS&lt;/p&gt;
+        </div>
+
+        <h3>2. Internal CSS</h3>
+        <div class="code-section">
+&lt;head&gt;
+    &lt;style&gt;
+        p { color: blue; }
+    &lt;/style&gt;
+&lt;/head&gt;
+        </div>
+
+        <h3>3. External CSS</h3>
+        <div class="code-section">
+&lt;head&gt;
+    &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+        </div>
+
+        <h2>💡 Best Practices</h2>
+        <ul>
+            <li>Gunakan external CSS untuk file yang besar</li>
+            <li>Gunakan class daripada ID untuk styling</li>
+            <li>Buat nama class yang deskriptif</li>
+            <li>Kelompokkan CSS berdasarkan komponen</li>
+            <li>Gunakan shorthand properties ketika memungkinkan</li>
+            <li>Konsisten dalam naming convention</li>
+        </ul>
+
+        <h2>🔗 Latihan</h2>
+        <p>Coba buat style untuk:</p>
+        <ul>
+            <li>Heading dengan warna dan font yang menarik</li>
+            <li>Paragraf dengan background dan padding</li>
+            <li>Button dengan hover effect</li>
+            <li>Card component dengan shadow dan border-radius</li>
+        </ul>
+    </div>
+</body>
+</html>

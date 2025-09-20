@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Materi Pemrograman Web</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #28a745, #20c997);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #28a745;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .project-card {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 10px;
+            padding: 20px;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .project-card h3 {
+            color: #28a745;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .project-icon {
+            font-size: 1.5em;
+        }
+        .tech-stack {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .tech-tag {
+            background: #e9ecef;
+            color: #495057;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            font-weight: bold;
+        }
+        .nav {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #dee2e6;
+        }
+        .nav a {
+            color: #28a745;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        .nav a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Projects</h1>
+            <p>Aplikasi web integratif yang menggabungkan HTML, CSS, dan JavaScript</p>
+        </div>
+
+        <div class="projects">
+            <a href="calculator/" class="project-card">
+                <h3><span class="project-icon">🧮</span> Calculator</h3>
+                <p>Kalkulator sederhana dengan operasi matematika dasar. Mendukung input keyboard dan memiliki UI yang responsif.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+            </a>
+
+            <a href="todo-list/" class="project-card">
+                <h3><span class="project-icon">📝</span> Todo List</h3>
+                <p>Aplikasi todo list interaktif untuk mengelola task dengan fitur add, edit, delete, dan mark as complete.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+                <small><em>Coming soon...</em></small>
+            </a>
+
+            <a href="color-generator/" class="project-card">
+                <h3><span class="project-icon">🎨</span> Color Generator</h3>
+                <p>Generator warna random dengan preview dan copy color code. Berguna untuk desainer dan developer.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+                <small><em>Coming soon...</em></small>
+            </a>
+
+            <a href="digital-clock/" class="project-card">
+                <h3><span class="project-icon">🕐</span> Digital Clock</h3>
+                <p>Jam digital dengan tanggal yang update real-time. Mendemonstrasikan JavaScript setInterval dan Date object.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                </div>
+                <small><em>Coming soon...</em></small>
+            </a>
+        </div>
+
+        <div class="nav">
+            <a href="../javascript/">← JavaScript Essentials</a>
+            <a href="../">Kembali ke Home</a>
+        </div>
+    </div>
+</body>
+</html>

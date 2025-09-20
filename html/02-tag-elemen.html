@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tag dan Elemen HTML</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .example {
+            background: #f8f8f8;
+            border-left: 4px solid #e34f26;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .tag-category {
+            background: #e7f3ff;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border: 1px solid #b3d9ff;
+        }
+        nav {
+            background: #333;
+            padding: 15px;
+            margin: -30px -30px 30px -30px;
+            border-radius: 10px 10px 0 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #e34f26;
+            padding-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="../">← Kembali ke HTML</a>
+            <a href="01-struktur-dasar.html">← Struktur Dasar</a>
+            <a href="03-formulir.html">Formulir →</a>
+        </nav>
+
+        <h1>Tag dan Elemen HTML</h1>
+        
+        <p>HTML menggunakan <strong>tag</strong> untuk menandai berbagai jenis konten. Tag dibungkus dengan tanda kurung sudut <code>&lt;&gt;</code> dan biasanya berpasangan (opening dan closing tag).</p>
+
+        <div class="tag-category">
+            <h2>📝 Heading Tags</h2>
+            <p>Digunakan untuk membuat judul dengan tingkat kepentingan berbeda:</p>
+            <div class="example">
+                <h1>Heading 1 (h1) - Paling Penting</h1>
+                <h2>Heading 2 (h2) - Sub Judul</h2>
+                <h3>Heading 3 (h3) - Sub Sub Judul</h3>
+                <h4>Heading 4 (h4)</h4>
+                <h5>Heading 5 (h5)</h5>
+                <h6>Heading 6 (h6) - Paling Kecil</h6>
+            </div>
+        </div>
+
+        <div class="tag-category">
+            <h2>📄 Text Content Tags</h2>
+            <div class="example">
+                <p>Ini adalah <strong>paragraf</strong> dengan teks <em>miring</em> dan <strong>tebal</strong>.</p>
+                <p>Kita juga bisa menggunakan <u>underline</u>, <mark>highlight</mark>, dan <del>strikethrough</del>.</p>
+                <blockquote>Ini adalah kutipan panjang (blockquote) yang biasanya digunakan untuk quote dari sumber lain.</blockquote>
+                <p>Untuk kode inline gunakan <code>&lt;code&gt;</code> tag.</p>
+            </div>
+        </div>
+
+        <div class="tag-category">
+            <h2>📋 List Tags</h2>
+            <div class="example">
+                <h3>Unordered List (Bullet Points):</h3>
+                <ul>
+                    <li>Item pertama</li>
+                    <li>Item kedua</li>
+                    <li>Item ketiga</li>
+                </ul>
+
+                <h3>Ordered List (Numbered):</h3>
+                <ol>
+                    <li>Langkah pertama</li>
+                    <li>Langkah kedua</li>
+                    <li>Langkah ketiga</li>
+                </ol>
+
+                <h3>Definition List:</h3>
+                <dl>
+                    <dt>HTML</dt>
+                    <dd>HyperText Markup Language</dd>
+                    <dt>CSS</dt>
+                    <dd>Cascading Style Sheets</dd>
+                </dl>
+            </div>
+        </div>
+
+        <div class="tag-category">
+            <h2>🔗 Link dan Media Tags</h2>
+            <div class="example">
+                <p><a href="https://www.google.com" target="_blank">Link ke Google</a> (opens in new tab)</p>
+                <p><a href="01-struktur-dasar.html">Link ke halaman lain dalam site</a></p>
+                <p><a href="mailto:someone@example.com">Email Link</a></p>
+                <p><a href="tel:+6281234567890">Phone Link</a></p>
+                
+                <h3>Gambar:</h3>
+                <img src="https://via.placeholder.com/300x200/e34f26/ffffff?text=HTML" alt="HTML Logo" width="300" height="200">
+                
+                <h3>Video (jika ada file video):</h3>
+                <video width="300" height="200" controls>
+                    <source src="example.mp4" type="video/mp4">
+                    <source src="example.webm" type="video/webm">
+                    Browser Anda tidak mendukung tag video.
+                </video>
+            </div>
+        </div>
+
+        <div class="tag-category">
+            <h2>📊 Table Tags</h2>
+            <div class="example">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Teknologi</th>
+                            <th>Fungsi</th>
+                            <th>Tingkat Kesulitan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>HTML</td>
+                            <td>Struktur</td>
+                            <td>Pemula</td>
+                        </tr>
+                        <tr>
+                            <td>CSS</td>
+                            <td>Styling</td>
+                            <td>Menengah</td>
+                        </tr>
+                        <tr>
+                            <td>JavaScript</td>
+                            <td>Interaktivitas</td>
+                            <td>Lanjutan</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="tag-category">
+            <h2>🎯 Semantic Tags</h2>
+            <p>Tag-tag ini memberikan makna struktural pada konten:</p>
+            <div class="example">
+                <header style="background: #f0f0f0; padding: 10px; margin: 5px 0;">
+                    <code>&lt;header&gt;</code> - Bagian header halaman
+                </header>
+                <nav style="background: #e0e0e0; padding: 10px; margin: 5px 0;">
+                    <code>&lt;nav&gt;</code> - Navigasi
+                </nav>
+                <main style="background: #f0f0f0; padding: 10px; margin: 5px 0;">
+                    <code>&lt;main&gt;</code> - Konten utama
+                    <section style="background: #e8e8e8; padding: 10px; margin: 5px;">
+                        <code>&lt;section&gt;</code> - Bagian konten
+                        <article style="background: #f8f8f8; padding: 10px; margin: 5px;">
+                            <code>&lt;article&gt;</code> - Artikel independen
+                        </article>
+                    </section>
+                    <aside style="background: #e8e8e8; padding: 10px; margin: 5px;">
+                        <code>&lt;aside&gt;</code> - Konten sampingan
+                    </aside>
+                </main>
+                <footer style="background: #d0d0d0; padding: 10px; margin: 5px 0;">
+                    <code>&lt;footer&gt;</code> - Footer halaman
+                </footer>
+            </div>
+        </div>
+
+        <h2>📝 Referensi Tag Umum</h2>
+        <table>
+            <tr>
+                <th>Tag</th>
+                <th>Deskripsi</th>
+                <th>Contoh</th>
+            </tr>
+            <tr>
+                <td><code>&lt;div&gt;</code></td>
+                <td>Container generik (block)</td>
+                <td><code>&lt;div&gt;Konten&lt;/div&gt;</code></td>
+            </tr>
+            <tr>
+                <td><code>&lt;span&gt;</code></td>
+                <td>Container generik (inline)</td>
+                <td><code>&lt;span&gt;Teks&lt;/span&gt;</code></td>
+            </tr>
+            <tr>
+                <td><code>&lt;br&gt;</code></td>
+                <td>Line break</td>
+                <td><code>Baris 1&lt;br&gt;Baris 2</code></td>
+            </tr>
+            <tr>
+                <td><code>&lt;hr&gt;</code></td>
+                <td>Horizontal rule (garis pemisah)</td>
+                <td><code>&lt;hr&gt;</code></td>
+            </tr>
+        </table>
+
+        <h2>💡 Tips Penggunaan Tag</h2>
+        <ul>
+            <li><strong>Gunakan semantic tags</strong> untuk SEO dan accessibility yang lebih baik</li>
+            <li><strong>Jangan skip heading levels</strong> (jangan langsung dari h1 ke h3)</li>
+            <li><strong>Selalu sertakan alt text</strong> pada gambar untuk accessibility</li>
+            <li><strong>Gunakan target="_blank"</strong> untuk link eksternal</li>
+            <li><strong>Validasi HTML</strong> secara berkala menggunakan W3C validator</li>
+        </ul>
+    </div>
+</body>
+</html>
