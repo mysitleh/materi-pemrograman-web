@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dasar JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #f7df1e, #333);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        nav {
+            background: #f7df1e;
+            color: #333;
+            padding: 15px;
+            margin: -30px -30px 30px -30px;
+            border-radius: 15px 15px 0 0;
+            font-weight: bold;
+        }
+        nav a {
+            color: #333;
+            text-decoration: none;
+            margin-right: 20px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #f7df1e;
+            padding-bottom: 10px;
+        }
+        .code-example {
+            background: #1e1e1e;
+            color: #dcdcdc;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        .output {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        .interactive-demo {
+            background: #e7f3ff;
+            border: 2px solid #4dabf7;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        button {
+            background: #f7df1e;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 5px;
+        }
+        button:hover {
+            background: #f1d000;
+        }
+        .result-display {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 10px;
+            margin: 10px 0;
+            min-height: 30px;
+        }
+        .data-type-demo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .data-type-card {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            padding: 15px;
+        }
+        .keyword {
+            color: #0066cc;
+            font-weight: bold;
+        }
+        .string {
+            color: #d73a49;
+        }
+        .number {
+            color: #005cc5;
+        }
+        .comment {
+            color: #6a737d;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="../">← Kembali ke JavaScript</a>
+            <a href="02-dom-manipulation.html">DOM Manipulation →</a>
+        </nav>
+
+        <h1>Dasar JavaScript</h1>
+        
+        <p>JavaScript adalah bahasa pemrograman yang berjalan di browser dan digunakan untuk membuat website menjadi interaktif. Mari kita pelajari konsep dasarnya!</p>
+
+        <h2>📝 Variabel</h2>
+        <p>Variabel digunakan untuk menyimpan data. Ada 3 cara mendeklarasikan variabel:</p>
+        
+        <div class="code-example">
+<span class="comment">// var (lama, hindari penggunaan)</span>
+<span class="keyword">var</span> nama = <span class="string">"John"</span>;
+
+<span class="comment">// let (untuk variabel yang bisa berubah)</span>
+<span class="keyword">let</span> umur = <span class="number">25</span>;
+umur = <span class="number">26</span>; <span class="comment">// bisa diubah</span>
+
+<span class="comment">// const (untuk konstanta)</span>
+<span class="keyword">const</span> PI = <span class="number">3.14159</span>;
+<span class="comment">// PI = 3.14; // Error! const tidak bisa diubah</span>
+        </div>
+
+        <div class="interactive-demo">
+            <h3>🧪 Coba Variabel:</h3>
+            <button onclick="demoVariables()">Jalankan Demo Variabel</button>
+            <div id="variable-result" class="result-display"></div>
+        </div>
+
+        <h2>🔢 Tipe Data</h2>
+        <div class="data-type-demo">
+            <div class="data-type-card">
+                <h4>String (Teks)</h4>
+                <div class="code-example">
+<span class="keyword">let</span> pesan = <span class="string">"Hello World"</span>;
+<span class="keyword">let</span> nama = <span class="string">'JavaScript'</span>;
+<span class="keyword">let</span> template = <span class="string">`Belajar ${nama}`</span>;
+                </div>
+            </div>
+            
+            <div class="data-type-card">
+                <h4>Number (Angka)</h4>
+                <div class="code-example">
+<span class="keyword">let</span> integer = <span class="number">42</span>;
+<span class="keyword">let</span> decimal = <span class="number">3.14</span>;
+<span class="keyword">let</span> negative = <span class="number">-10</span>;
+                </div>
+            </div>
+            
+            <div class="data-type-card">
+                <h4>Boolean</h4>
+                <div class="code-example">
+<span class="keyword">let</span> aktif = <span class="keyword">true</span>;
+<span class="keyword">let</span> selesai = <span class="keyword">false</span>;
+                </div>
+            </div>
+            
+            <div class="data-type-card">
+                <h4>Array</h4>
+                <div class="code-example">
+<span class="keyword">let</span> buah = [<span class="string">"apel"</span>, <span class="string">"pisang"</span>, <span class="string">"jeruk"</span>];
+<span class="keyword">let</span> angka = [<span class="number">1</span>, <span class="number">2</span>, <span class="number">3</span>, <span class="number">4</span>, <span class="number">5</span>];
+                </div>
+            </div>
+            
+            <div class="data-type-card">
+                <h4>Object</h4>
+                <div class="code-example">
+<span class="keyword">let</span> person = {
+    nama: <span class="string">"John"</span>,
+    umur: <span class="number">25</span>,
+    aktif: <span class="keyword">true</span>
+};
+                </div>
+            </div>
+            
+            <div class="data-type-card">
+                <h4>Null & Undefined</h4>
+                <div class="code-example">
+<span class="keyword">let</span> kosong = <span class="keyword">null</span>;
+<span class="keyword">let</span> belumDiisi; <span class="comment">// undefined</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="interactive-demo">
+            <h3>🧪 Coba Tipe Data:</h3>
+            <button onclick="demoDataTypes()">Jalankan Demo Tipe Data</button>
+            <div id="datatype-result" class="result-display"></div>
+        </div>
+
+        <h2>🔧 Operator</h2>
+        
+        <h3>Arithmetic Operators</h3>
+        <div class="code-example">
+<span class="keyword">let</span> a = <span class="number">10</span>;
+<span class="keyword">let</span> b = <span class="number">3</span>;
+
+console.log(a + b); <span class="comment">// 13 (penjumlahan)</span>
+console.log(a - b); <span class="comment">// 7 (pengurangan)</span>
+console.log(a * b); <span class="comment">// 30 (perkalian)</span>
+console.log(a / b); <span class="comment">// 3.333... (pembagian)</span>
+console.log(a % b); <span class="comment">// 1 (modulus/sisa bagi)</span>
+console.log(a ** b); <span class="comment">// 1000 (pangkat)</span>
+        </div>
+
+        <h3>Comparison Operators</h3>
+        <div class="code-example">
+<span class="keyword">let</span> x = <span class="number">5</span>;
+<span class="keyword">let</span> y = <span class="string">"5"</span>;
+
+console.log(x == y);  <span class="comment">// true (nilai sama, tipe beda)</span>
+console.log(x === y); <span class="comment">// false (strict equality)</span>
+console.log(x != y);  <span class="comment">// false</span>
+console.log(x !== y); <span class="comment">// true (strict inequality)</span>
+console.log(x > <span class="number">3</span>);   <span class="comment">// true</span>
+console.log(x <= <span class="number">5</span>);  <span class="comment">// true</span>
+        </div>
+
+        <div class="interactive-demo">
+            <h3>🧪 Coba Operator:</h3>
+            <button onclick="demoOperators()">Jalankan Demo Operator</button>
+            <div id="operator-result" class="result-display"></div>
+        </div>
+
+        <h2>🎯 Function (Fungsi)</h2>
+        
+        <h3>Function Declaration</h3>
+        <div class="code-example">
+<span class="comment">// Cara tradisional</span>
+<span class="keyword">function</span> sapa(nama) {
+    <span class="keyword">return</span> <span class="string">"Halo, "</span> + nama + <span class="string">"!"</span>;
+}
+
+<span class="comment">// Memanggil fungsi</span>
+console.log(sapa(<span class="string">"John"</span>)); <span class="comment">// "Halo, John!"</span>
+        </div>
+
+        <h3>Arrow Function (ES6+)</h3>
+        <div class="code-example">
+<span class="comment">// Arrow function</span>
+<span class="keyword">const</span> kali = (a, b) => a * b;
+
+<span class="comment">// Multi-line arrow function</span>
+<span class="keyword">const</span> hitungLuas = (panjang, lebar) => {
+    <span class="keyword">const</span> luas = panjang * lebar;
+    <span class="keyword">return</span> luas;
+};
+
+console.log(kali(<span class="number">4</span>, <span class="number">5</span>)); <span class="comment">// 20</span>
+console.log(hitungLuas(<span class="number">10</span>, <span class="number">8</span>)); <span class="comment">// 80</span>
+        </div>
+
+        <div class="interactive-demo">
+            <h3>🧪 Coba Function:</h3>
+            <button onclick="demoFunctions()">Jalankan Demo Function</button>
+            <div id="function-result" class="result-display"></div>
+        </div>
+
+        <h2>🔀 Control Flow</h2>
+        
+        <h3>If-Else Statement</h3>
+        <div class="code-example">
+<span class="keyword">let</span> nilai = <span class="number">85</span>;
+
+<span class="keyword">if</span> (nilai >= <span class="number">90</span>) {
+    console.log(<span class="string">"Grade: A"</span>);
+} <span class="keyword">else if</span> (nilai >= <span class="number">80</span>) {
+    console.log(<span class="string">"Grade: B"</span>);
+} <span class="keyword">else if</span> (nilai >= <span class="number">70</span>) {
+    console.log(<span class="string">"Grade: C"</span>);
+} <span class="keyword">else</span> {
+    console.log(<span class="string">"Grade: D"</span>);
+}
+        </div>
+
+        <h3>Loop</h3>
+        <div class="code-example">
+<span class="comment">// For loop</span>
+<span class="keyword">for</span> (<span class="keyword">let</span> i = <span class="number">0</span>; i < <span class="number">5</span>; i++) {
+    console.log(<span class="string">"Iterasi ke-"</span> + i);
+}
+
+<span class="comment">// While loop</span>
+<span class="keyword">let</span> count = <span class="number">0</span>;
+<span class="keyword">while</span> (count < <span class="number">3</span>) {
+    console.log(<span class="string">"Count: "</span> + count);
+    count++;
+}
+
+<span class="comment">// For...of loop (untuk array)</span>
+<span class="keyword">const</span> fruits = [<span class="string">"apel"</span>, <span class="string">"pisang"</span>, <span class="string">"jeruk"</span>];
+<span class="keyword">for</span> (<span class="keyword">const</span> fruit <span class="keyword">of</span> fruits) {
+    console.log(fruit);
+}
+        </div>
+
+        <div class="interactive-demo">
+            <h3>🧪 Coba Control Flow:</h3>
+            <button onclick="demoControlFlow()">Jalankan Demo Control Flow</button>
+            <div id="control-result" class="result-display"></div>
+        </div>
+
+        <h2>💡 Tips JavaScript</h2>
+        <ul>
+            <li><strong>Gunakan const dan let</strong> daripada var</li>
+            <li><strong>Gunakan === dan !==</strong> untuk perbandingan yang strict</li>
+            <li><strong>Beri nama variabel dan function yang deskriptif</strong></li>
+            <li><strong>Gunakan camelCase</strong> untuk naming convention</li>
+            <li><strong>Gunakan browser console</strong> untuk debugging dan eksperimen</li>
+            <li><strong>Selalu handle error</strong> dengan try-catch untuk kode yang berisiko</li>
+        </ul>
+
+        <h2>🔗 Latihan</h2>
+        <p>Coba buat:</p>
+        <ul>
+            <li>Function untuk menghitung luas lingkaran</li>
+            <li>Function untuk mencari nilai tertinggi dari array</li>
+            <li>Program sederhana untuk menentukan apakah bilangan genap atau ganjil</li>
+            <li>Loop untuk membuat tabel perkalian</li>
+        </ul>
+    </div>
+
+    <script>
+        function demoVariables() {
+            const result = document.getElementById('variable-result');
+            
+            // Demo variabel
+            let nama = "JavaScript";
+            let tahun = 2024;
+            const PI = 3.14159;
+            
+            result.innerHTML = `
+                <strong>Demo Variabel:</strong><br>
+                Nama: ${nama}<br>
+                Tahun: ${tahun}<br>
+                PI: ${PI}<br>
+                <br>
+                <em>Mengubah nilai tahun...</em><br>
+                Tahun sebelum: ${tahun}<br>
+            `;
+            
+            // Mengubah nilai
+            setTimeout(() => {
+                tahun = 2025;
+                result.innerHTML += `Tahun sesudah: ${tahun}`;
+            }, 1000);
+        }
+
+        function demoDataTypes() {
+            const result = document.getElementById('datatype-result');
+            
+            const string = "Hello World";
+            const number = 42;
+            const boolean = true;
+            const array = ["apel", "pisang", "jeruk"];
+            const object = { nama: "John", umur: 25 };
+            const nullValue = null;
+            const undefinedValue = undefined;
+            
+            result.innerHTML = `
+                <strong>Demo Tipe Data:</strong><br>
+                String: "${string}" (${typeof string})<br>
+                Number: ${number} (${typeof number})<br>
+                Boolean: ${boolean} (${typeof boolean})<br>
+                Array: [${array.join(', ')}] (${typeof array})<br>
+                Object: ${JSON.stringify(object)} (${typeof object})<br>
+                Null: ${nullValue} (${typeof nullValue})<br>
+                Undefined: ${undefinedValue} (${typeof undefinedValue})
+            `;
+        }
+
+        function demoOperators() {
+            const result = document.getElementById('operator-result');
+            
+            const a = 10;
+            const b = 3;
+            const x = 5;
+            const y = "5";
+            
+            result.innerHTML = `
+                <strong>Demo Operator:</strong><br>
+                <em>Arithmetic (a=${a}, b=${b}):</em><br>
+                ${a} + ${b} = ${a + b}<br>
+                ${a} - ${b} = ${a - b}<br>
+                ${a} * ${b} = ${a * b}<br>
+                ${a} / ${b} = ${a / b}<br>
+                ${a} % ${b} = ${a % b}<br>
+                <br>
+                <em>Comparison (x=${x}, y="${y}"):</em><br>
+                x == y: ${x == y}<br>
+                x === y: ${x === y}<br>
+                x !== y: ${x !== y}
+            `;
+        }
+
+        function demoFunctions() {
+            const result = document.getElementById('function-result');
+            
+            // Traditional function
+            function sapa(nama) {
+                return "Halo, " + nama + "!";
+            }
+            
+            // Arrow function
+            const kali = (a, b) => a * b;
+            
+            // Function dengan multiple statements
+            const hitungGrade = (nilai) => {
+                if (nilai >= 90) return "A";
+                else if (nilai >= 80) return "B";
+                else if (nilai >= 70) return "C";
+                else return "D";
+            };
+            
+            result.innerHTML = `
+                <strong>Demo Function:</strong><br>
+                sapa("JavaScript"): ${sapa("JavaScript")}<br>
+                kali(4, 5): ${kali(4, 5)}<br>
+                hitungGrade(85): ${hitungGrade(85)}<br>
+                hitungGrade(95): ${hitungGrade(95)}
+            `;
+        }
+
+        function demoControlFlow() {
+            const result = document.getElementById('control-result');
+            
+            let output = "<strong>Demo Control Flow:</strong><br>";
+            
+            // If-else demo
+            const nilai = 85;
+            let grade;
+            if (nilai >= 90) grade = "A";
+            else if (nilai >= 80) grade = "B";
+            else if (nilai >= 70) grade = "C";
+            else grade = "D";
+            
+            output += `Nilai ${nilai} = Grade ${grade}<br><br>`;
+            
+            // Loop demo
+            output += "<em>For loop (0 to 4):</em><br>";
+            for (let i = 0; i < 5; i++) {
+                output += `Iterasi ${i}<br>`;
+            }
+            
+            output += "<br><em>Array loop:</em><br>";
+            const fruits = ["apel", "pisang", "jeruk"];
+            fruits.forEach((fruit, index) => {
+                output += `${index + 1}. ${fruit}<br>`;
+            });
+            
+            result.innerHTML = output;
+        }
+    </script>
+</body>
+</html>

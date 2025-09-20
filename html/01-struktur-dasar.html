@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struktur Dasar HTML</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .code-example {
+            background: #f8f8f8;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+        }
+        .highlight {
+            background: #e7f3ff;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        nav {
+            background: #333;
+            padding: 15px;
+            margin: -30px -30px 30px -30px;
+            border-radius: 10px 10px 0 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #e34f26;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #555;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="../">← Kembali ke HTML</a>
+            <a href="../02-tag-elemen.html">Tag & Elemen →</a>
+        </nav>
+
+        <h1>Struktur Dasar HTML</h1>
+        
+        <p>HTML (HyperText Markup Language) adalah bahasa markup yang digunakan untuk membuat halaman web. Setiap dokumen HTML memiliki struktur dasar yang harus diikuti.</p>
+
+        <h2>📝 Struktur Minimal HTML5</h2>
+        <div class="code-example">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="id"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Judul Halaman&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Selamat Datang di Web Saya&lt;/h1&gt;
+    &lt;p&gt;Ini adalah paragraf pertama dalam halaman web.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+        </div>
+
+        <h2>🔍 Penjelasan Setiap Bagian</h2>
+        
+        <h3>1. DOCTYPE Declaration</h3>
+        <div class="code-example">&lt;!DOCTYPE html&gt;</div>
+        <p>Deklarasi ini memberitahu browser bahwa dokumen ini menggunakan HTML5. Harus ditulis di baris pertama.</p>
+
+        <h3>2. Element HTML</h3>
+        <div class="code-example">&lt;html lang="id"&gt;</div>
+        <p>Tag pembuka dokumen HTML. Atribut <span class="highlight">lang="id"</span> menunjukkan bahwa konten dalam bahasa Indonesia.</p>
+
+        <h3>3. Element HEAD</h3>
+        <p>Bagian head berisi metadata tentang dokumen yang tidak ditampilkan langsung di halaman:</p>
+        <ul>
+            <li><strong>meta charset</strong>: Menentukan encoding karakter (UTF-8 untuk support karakter internasional)</li>
+            <li><strong>meta viewport</strong>: Mengatur tampilan pada perangkat mobile</li>
+            <li><strong>title</strong>: Judul yang tampil di tab browser</li>
+        </ul>
+
+        <h3>4. Element BODY</h3>
+        <p>Bagian body berisi semua konten yang akan ditampilkan di halaman web seperti teks, gambar, link, dll.</p>
+
+        <h2>🎨 Contoh Implementasi Lengkap</h2>
+        <div class="code-example">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="id"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;meta name="description" content="Halaman web pertama saya"&gt;
+    &lt;meta name="author" content="Nama Anda"&gt;
+    &lt;title&gt;Halaman Web Pertama Saya&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Selamat Datang&lt;/h1&gt;
+        &lt;p&gt;Ini adalah website pertama saya&lt;/p&gt;
+    &lt;/header&gt;
+    
+    &lt;main&gt;
+        &lt;section&gt;
+            &lt;h2&gt;Tentang Saya&lt;/h2&gt;
+            &lt;p&gt;Saya sedang belajar pemrograman web dengan HTML, CSS, dan JavaScript.&lt;/p&gt;
+        &lt;/section&gt;
+    &lt;/main&gt;
+    
+    &lt;footer&gt;
+        &lt;p&gt;&amp;copy; 2024 Website Saya. All rights reserved.&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+        </div>
+
+        <h2>✅ Best Practices</h2>
+        <ul>
+            <li>Selalu gunakan <code>&lt;!DOCTYPE html&gt;</code> di awal dokumen</li>
+            <li>Tentukan bahasa dengan atribut <code>lang</code></li>
+            <li>Gunakan UTF-8 encoding untuk support karakter internasional</li>
+            <li>Sertakan meta viewport untuk responsive design</li>
+            <li>Berikan title yang deskriptif dan unik untuk setiap halaman</li>
+            <li>Indent kode dengan konsisten untuk readability</li>
+        </ul>
+
+        <h2>🔗 Latihan</h2>
+        <p>Coba buat dokumen HTML sederhana dengan struktur dasar di atas. Isi dengan informasi tentang diri Anda!</p>
+    </div>
+</body>
+</html>
